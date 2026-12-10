@@ -140,9 +140,9 @@ NeuroBridge-Ed/
 
 | Name | Contribution |
 |---|---|
-| **Brave Madeya** | Project concept, Dify workflow design and build |
+| **Brave Madeya** | Dify workflow design and build |
 | **Belvin Benny** | Knowledge base: source research, curation and trimming (AFIRM brief packets) |
-| **Christel Bervel** | _Add contribution_ |
+| **Christel Bervel** | Introduced the project idea to the group; led project documentation |
 
 *Course: BIS 697X — AI for Business, Central Michigan University.*
 
