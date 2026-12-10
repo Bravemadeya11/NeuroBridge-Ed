@@ -130,6 +130,7 @@ NeuroBridge-Ed/
 
 - Visual schedule / picture-card output (image generation or icon sets)
 - Text-to-speech for students who prefer listening
+- Multilingual output for families who speak languages other than English
 - Educator feedback loop to score and refine outputs
 - LMS integration (Google Classroom / Canvas) to adapt assignments where they are posted
 
